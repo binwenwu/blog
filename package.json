@@ -1,6 +1,7 @@
 {
   "name": "blog-next",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

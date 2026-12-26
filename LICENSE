@@ -1,0 +1,20 @@
+Licensing scope for binwenwu/blog
+
+There is no project-wide open source license.
+
+The MIT License in LICENSES/MIT.txt applies only to original, independently
+copyrightable program contributions and technical documentation by Binwen Wu
+for which Binwen Wu holds the rights. This includes the original setup
+instructions in README.md and README.en.md and the configuration example
+in .env.example. It does not cover entire files merely because they were
+edited here.
+
+This project is based on ZHANGYU's zhangyu1818/blog (next14), revision
+6f222f1b193583c9a866c142513fd4036f4bc7ab. No license covering that code
+was found at that revision. This repository grants no rights in that
+material. Obtain permission from the relevant rights holders before relying
+on a right to redistribute the application, including modified versions.
+
+The MIT grant above excludes posts, comments, summaries, personal content,
+images, logos, trademarks, fonts and third-party material. Separate rights
+and licenses apply. See THIRD_PARTY.md for provenance and notices.

@@ -26,7 +26,10 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
+.env
+.env.*
 .env*.local
+!/.env.example
 
 # vercel
 .vercel
@@ -37,4 +40,3 @@ next-env.d.ts
 
 .idea
 dist
-.env
