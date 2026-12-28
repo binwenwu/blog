@@ -6,6 +6,25 @@
 
 **Licensing is limited.** This codebase derives from ZHANGYU’s [zhangyu1818/blog](https://github.com/zhangyu1818/blog/tree/6f222f1b193583c9a866c142513fd4036f4bc7ab). No license covering that snapshot was found. Only original program contributions and technical documentation that Binwen Wu can independently license are covered by the [MIT text](LICENSES/MIT.txt). Keep its copyright and permission notices with copies or substantial portions, including commercial use. Obtain permission for upstream code before redistributing the application. Posts, comments, summaries, personal material, images, brands, fonts and third-party packages have separate rights. See [LICENSE](LICENSE) and [THIRD_PARTY.md](THIRD_PARTY.md) before reuse or publication.
 
+## Preview
+
+These screenshots show the content and settings of the [archived blog](https://blog.cd404.com/).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/home-dark.png">
+  <img src="docs/screenshots/home-light.png" width="100%" alt="Blog homepage with a short bio, pinned projects on sticky notes, and a skills panel">
+</picture>
+
+<details>
+<summary>View a desktop article and the mobile post list</summary>
+
+<p align="center">
+  <a href="docs/screenshots/article.png"><img src="docs/screenshots/article.png" width="75%" alt="Go Context article in dark mode with a table of contents and syntax-highlighted code"></a>
+  <a href="docs/screenshots/mobile-posts.png"><img src="docs/screenshots/mobile-posts.png" width="23%" alt="Single-column mobile post list with titles, tags, and summaries"></a>
+</p>
+
+</details>
+
 ## Prepare the content source
 
 1. Use a public repository owned by a GitHub **user**. The pinned projects query expects a user account. The code and content repositories can differ. [Enable Discussions](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/enabling-or-disabling-github-discussions-for-a-repository) under Settings → General → Features.

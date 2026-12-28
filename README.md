@@ -6,6 +6,25 @@
 
 **授权范围有限。** 本项目基于 ZHANGYU 的 [zhangyu1818/blog](https://github.com/zhangyu1818/blog/tree/6f222f1b193583c9a866c142513fd4036f4bc7ab)。尚未查到覆盖这份上游代码的许可。仅 Binwen Wu 有权授权的独立原创程序贡献和技术文档适用 MIT，见 [LICENSE](LICENSE)。整站再发布、商用和素材复用仍须分别确认授权。以下是有权使用本项目时的配置说明。
 
+## 界面预览
+
+截图来自[旧博客归档站](https://blog.cd404.com/)，展示的是本站的内容和配置。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/home-dark.png">
+  <img src="docs/screenshots/home-light.png" width="100%" alt="博客首页的个人简介、置顶项目便签和技能卡片">
+</picture>
+
+<details>
+<summary>查看桌面端文章页和手机端文章列表</summary>
+
+<p align="center">
+  <a href="docs/screenshots/article.png"><img src="docs/screenshots/article.png" width="75%" alt="深色模式下的 Go Context 文章，正文旁有章节目录，代码带语法高亮"></a>
+  <a href="docs/screenshots/mobile-posts.png"><img src="docs/screenshots/mobile-posts.png" width="23%" alt="手机上的单列文章列表，包含标题、标签和摘要"></a>
+</p>
+
+</details>
+
 ## 1. 准备可信的内容源
 
 正文和简介会在开发机或构建机上经 `rsc-mdx` 调用 [MDX evaluate](https://mdxjs.com/packages/mdx/)，能执行 JavaScript。**不要直接连接任何人都能发主题的仓库。** 程序会搜索全部分类，无作者白名单、草稿或审核开关。
