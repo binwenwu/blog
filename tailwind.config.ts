@@ -1,5 +1,5 @@
 import typography from '@tailwindcss/typography'
-import plugin from 'tailwindcss/plugin'
+import plugin from 'tailwindcss/plugin.js'
 import tailwindAnimate from 'tailwindcss-animate'
 import reactAriaComponent from 'tailwindcss-react-aria-components'
 

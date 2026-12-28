@@ -43,6 +43,50 @@
   }
 }
 
+main > header > h1,
+article.prose {
+  overflow-wrap: anywhere;
+}
+
+article.prose {
+  min-width: 0;
+}
+
+/* 文章和列表共用导航，留出字体、主题两个按钮的位置。 */
+@media (max-width: 419px) {
+  header:has(> nav.flex > a) {
+    padding-inline: 0.5rem;
+    gap: 0.5rem;
+  }
+
+  header:has(> nav.flex > a) > nav {
+    gap: 0.75rem;
+  }
+
+  header:has(> nav.flex > a) > a > h1 {
+    font-size: clamp(1rem, 5vw, 1.25rem);
+  }
+}
+
+/* MDX 的 contents 包裹层会挡住 Typography 的首元素选择器。 */
+article.prose > .contents:first-child > :first-child {
+  margin-top: 0;
+}
+
+article.prose :is(li, blockquote) :is(pre, img) {
+  margin-inline: 0;
+}
+
+/* 桌面端保留原生表格布局，窄屏允许表格独立滚动。 */
+@media (max-width: 767px) {
+  article.prose table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-wrap: normal;
+  }
+}
+
 @layer utilities {
   @keyframes hello {
     50% {
